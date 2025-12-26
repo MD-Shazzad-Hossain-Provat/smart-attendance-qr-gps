@@ -1,0 +1,47 @@
+name: smart_attendance
+description: "A mobile app for Smart Classroom Attendance using QR and GPS."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.10.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ------------------------------
+  # State management & networking
+  # ------------------------------
+  provider: ^6.1.2
+  http: ^1.6.0
+
+  # ------------------------------
+  # QR, scanner & location
+  # ------------------------------
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^7.1.3
+  geolocator: ^14.0.2
+  permission_handler: ^12.0.1
+
+  # ------------------------------
+  # PDF export & file handling
+  # ------------------------------
+  pdf: ^3.11.3
+  path_provider: ^2.1.3
+  open_file: ^3.3.2
+  share_plus: ^12.0.1
+  printing: ^5.14.2
+
+  # ------------------------------
+  # UI
+  # ------------------------------
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
